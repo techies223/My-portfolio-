@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="I use Docker to explore how an AI agent and its tools can run consistently across environments.">
+<meta name="theme-color" content="#0d0b0b">
+<title>Docker &amp; agent deployments | Madhan Balaji</title>
+<link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/site.css?v=gold1">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar">
+<a class="brand" href="../"><span aria-hidden="true">MB<b>.</b></span>Madhan Balaji</a>
+<nav aria-label="Main navigation"><a href="../#experience">Experience</a><a href="./">Projects</a><a href="../#about">About</a></nav>
+</div></header>
+<main id="main">
+
+<div class="wrap detail">
+<a class="textlink" href="./"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg> All projects</a>
+<div class="project-hero"><div><p class="kicker">Deployment</p>
+<h1>Docker &amp; agent deployments<b>.</b></h1><p class="intro">I use Docker to explore how an AI agent and its tools can run consistently across environments.</p></div>
+<svg class="art" viewBox="0 0 320 220" aria-hidden="true"><use href="../assets/illustrations.svg#p2"/></svg></div>
+<div class="notes">
+<section><h2>What needs to travel?</h2><p>An agent may depend on a particular runtime, packages and a separate tool service. I want to be able to move the application without having to rebuild its environment by hand.</p></section>
+<section><h2>A two-service example</h2><p>Package the agent and the tool service separately. Start them together with Docker Compose, pass configuration at runtime and keep credentials out of the images.</p></section>
+<section><h2>A restart test</h2><p>Start with a sample request, restart the tool service and repeat the request. The agent should explain any interruption and recover when the service returns.</p></section>
+</div>
+<a class="next" href="personal-erp.html"><span class="label">Next project</span><span>Personal ERP <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></span></a>
+</div>
+</main>
+<footer><div class="wrap foot"><a href="../">Madhan Balaji</a><a href="#top">Back to top <svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a></div></footer>
+</body></html>
