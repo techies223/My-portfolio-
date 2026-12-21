@@ -1,0 +1,16 @@
+# Local operating system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Keep local configuration and credentials out of the repository
+.env
+.env.*
+!.env.example
+
+# Python and development artifacts
+__pycache__/
+.venv/
+node_modules/
